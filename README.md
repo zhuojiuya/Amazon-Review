@@ -113,7 +113,7 @@ from reveyes import ReveyesClient
 
 client = ReveyesClient(
     api_key="your_api_key",                            # Required
-    base_url="https://server.reveyes.cn/api/openapi",  # Optional, default shown
+    base_url="https://server.reveyes.cn/api/open",  # Optional, default shown
     timeout=30,                                         # Optional, seconds
 )
 ```
@@ -121,7 +121,7 @@ client = ReveyesClient(
 | Parameter  | Type  | Default                                       | Description                        |
 |------------|-------|-----------------------------------------------|------------------------------------|
 | `api_key`  | `str` | —                                             | Your Reveyes API key (**required**) |
-| `base_url` | `str` | `https://server.reveyes.cn/api/openapi`       | API base URL                       |
+| `base_url` | `str` | `https://server.reveyes.cn/api/open`       | API base URL                       |
 | `timeout`  | `int` | `30`                                          | HTTP request timeout in seconds    |
 
 ---
@@ -644,7 +644,7 @@ from reveyes import ReveyesClient
 
 client = ReveyesClient(
     api_key="你的API Key",                             # 必填
-    base_url="https://server.reveyes.cn/api/openapi",  # 可选，默认值如左
+    base_url="https://server.reveyes.cn/api/open",  # 可选，默认值如左
     timeout=30,                                         # 可选，单位秒
 )
 ```
@@ -652,7 +652,7 @@ client = ReveyesClient(
 | 参数 | 类型 | 默认值 | 说明 |
 |------|------|--------|------|
 | `api_key` | `str` | — | API Key（**必填**） |
-| `base_url` | `str` | `https://server.reveyes.cn/api/openapi` | API 地址 |
+| `base_url` | `str` | `https://server.reveyes.cn/api/open` | API 地址 |
 | `timeout` | `int` | `30` | HTTP 请求超时秒数 |
 
 ---
