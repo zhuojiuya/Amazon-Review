@@ -24,7 +24,7 @@ from .models import (
     TaskResult,
 )
 
-DEFAULT_BASE_URL = "https://server.reveyes.cn/api/openapi"
+DEFAULT_BASE_URL = "https://server.reveyes.cn/api/open"
 
 _ERROR_MAP = {
     1001: AuthenticationError,

@@ -142,7 +142,7 @@ Submit a review scraping task. Credits are pre-deducted upfront and any unused a
 |-------|------|----------|---------|-------------|
 | `asin` | `str` | ✅ | — | Amazon ASIN (e.g. `"B08N5WRWNW"`) |
 | `marketplace` | `str` | | `"US"` | Marketplace code (see full list below). Default `"US"` |
-| `pages` | `int` | | `1` | Number of review pages to scrape (1–10). 1 page ≈ 10 reviews. **Counts as 1 credit per page.** |
+| `pages` | `int` | | `1` | Pages to scrape (1–10). 1 page ≈ 10 reviews, **1 credit per page**. The system auto-detects the actual max pages for each ASIN — if unsure, just set `10` and unused credits are refunded automatically. |
 | `filter_star` | `str` | | `"all_stars"` | Star filter. Values: `all_stars` `one_star` `two_star` `three_star` `four_star` `five_star` `positive` `critical` |
 | `filter_sort_by` | `str` | | `"recent"` | Sort order. Values: `recent` `helpful` |
 | `filter_reviewer_type` | `str` | | `"all_reviews"` | Reviewer type. Values: `all_reviews` `avp_only_reviews` (verified purchases only) |
@@ -673,7 +673,7 @@ task: FetchTaskResult = client.fetch_reviews(asins)
 |------|------|------|--------|------|
 | `asin` | `str` | ✅ | — | 亚马逊 ASIN，如 `"B08N5WRWNW"` |
 | `marketplace` | `str` | | `"US"` | 站点代码，见下方完整列表 |
-| `pages` | `int` | | `1` | 抓取页数（1–10）。1 页 ≈ 10 条评论，**消耗 1 积分/页** |
+| `pages` | `int` | | `1` | 抓取页数（1–10）。1 页 ≈ 10 条评论，**1 积分/页**。系统会自动识别 ASIN 实际最大页数，不确定时直接填 `10`，多余积分自动退还。 |
 | `filter_star` | `str` | | `"all_stars"` | 星级筛选：`all_stars` `one_star` `two_star` `three_star` `four_star` `five_star` `positive` `critical` |
 | `filter_sort_by` | `str` | | `"recent"` | 排序方式：`recent`（最新）`helpful`（最有用） |
 | `filter_reviewer_type` | `str` | | `"all_reviews"` | 评论类型：`all_reviews` `avp_only_reviews`（仅已验证购买） |

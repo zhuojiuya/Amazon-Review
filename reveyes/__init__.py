@@ -24,7 +24,7 @@ from .exceptions import (
     APIError,
 )
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 __all__ = [
     "ReveyesClient",
     "AsinFetchItem",
